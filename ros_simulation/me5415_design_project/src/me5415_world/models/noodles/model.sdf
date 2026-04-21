@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="noodles">
+    <link name="noodles_link">
+      <visual name="noodles_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://noodles/meshes/noodles.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="noodles_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.036</radius>
+            <length>0.012</length>
+          </cylinder> 
+        </geometry>
+      </collision>
+      <!-- <collision name="noodles_collision">
+        <geometry>
+          <mesh>
+            <uri>model://noodles/meshes/noodles.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </collision> -->
+      <inertial>
+        <mass>0.2</mass>
+      </inertial>
+    </link>
+  </model>
+</sdf>

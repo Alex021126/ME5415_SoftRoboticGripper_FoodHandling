@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="sausage">
+    <link name="sausage_link">
+      <visual name="sausage_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://sausage/meshes/sausage.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="sausage_collision">
+        <pose>0 0 0 1.571 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.0105</radius>
+            <length>0.12</length>
+          </cylinder> 
+        </geometry>
+      </collision>
+      <!-- <collision name="sausage_collision">
+        <geometry>
+          <mesh>
+            <uri>model://sausage/meshes/sausage.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </collision> -->
+      <inertial>
+        <mass>0.2</mass>
+      </inertial>
+    </link>
+  </model>
+</sdf>

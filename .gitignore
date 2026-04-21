@@ -1,0 +1,67 @@
+# macOS and editor metadata
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ROS / Catkin generated files
+build/
+devel/
+install/
+logs/
+build_isolated/
+devel_isolated/
+install_isolated/
+**/build/
+**/devel/
+**/install/
+**/logs/
+**/build_isolated/
+**/devel_isolated/
+**/install_isolated/
+*.bag
+*.pcd
+
+# Generated ROS messages and dynamic reconfigure outputs
+msg_gen/
+srv_gen/
+msg/*Action.msg
+msg/*ActionFeedback.msg
+msg/*ActionGoal.msg
+msg/*ActionResult.msg
+msg/*Feedback.msg
+msg/*Goal.msg
+msg/*Result.msg
+msg/_*.py
+srv/_*.py
+*.cfgc
+/cfg/cpp/
+/cfg/*.py
+
+# SOFA local runtime and generated outputs
+.sofa-py*/
+SOFA_v*/
+Sofa_v*/
+sofa_v*/
+*.log
+
+# CMake and IDE files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeLists.txt.user
+.project
+.cproject
+qtcreator-*
+*.user
+

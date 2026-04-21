@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="greenbean">
+    <link name="greenbean_link">
+      <visual name="greenbean_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://greenbean/meshes/greenbean.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="greenbean_collision">
+        <pose>0 0 0 1.571 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.0035</radius>
+            <length>0.058</length>
+          </cylinder> 
+        </geometry>
+      </collision>
+      <!-- <collision name="greenbean_collision">
+        <geometry>
+          <mesh>
+            <uri>model://greenbean/meshes/greenbean.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </collision> -->
+      <inertial>
+        <mass>0.07</mass>
+      </inertial>
+    </link>
+  </model>
+</sdf>

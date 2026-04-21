@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="juicebottle">
+    <link name="juicebottle_link">
+      <inertial>
+        <mass>0.5</mass>
+      </inertial>
+      <collision name="bot_collision">
+        <pose>0 0 -0.068 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.032</radius>
+            <length>0.11</length>
+          </cylinder> 
+        </geometry>
+      </collision>
+      <collision name="top_collision">
+        <pose>0 0 0.0065 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.025</radius>
+            <length>0.039</length>
+          </cylinder>   
+        </geometry>
+      </collision>
+      <visual name="juicebottle_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://juicebottle/meshes/juicebottle.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <!-- <visual name="bot">
+        <pose>0 0 -0.068 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.032</radius>
+            <length>0.11</length>
+          </cylinder> 
+        </geometry>
+      </visual>
+      <visual name="top">
+        <pose>0 0 0.0065 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.025</radius>
+            <length>0.039</length>
+          </cylinder>
+        </geometry>
+      </visual> -->
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="slice">
+    <link name="slice_link">
+      <visual name="slice_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://slice/meshes/slice.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="slice_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.022</radius>
+            <length>0.004</length>
+          </cylinder> 
+        </geometry>
+      </collision>
+      <!-- <collision name="slice_collision">
+        <geometry>
+          <mesh>
+            <uri>model://slice/meshes/slice.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </collision> -->
+      <inertial>
+        <mass>0.05</mass>
+      </inertial>
+    </link>
+  </model>
+</sdf>
